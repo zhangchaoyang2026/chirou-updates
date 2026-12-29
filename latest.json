@@ -1,12 +1,12 @@
 {
-  "version": "1.7.7",
-  "published_at": "2026-12-29 16:48:35",
-  "file": "吃肉搭档_升级包_v1.7.7.exe",
-  "asset": "chirou_setup_v1.7.7.exe",
-  "url": "https://github.com/zhangchaoyang2026/chirou-updates/releases/download/v1.7.7/chirou_setup_v1.7.7.exe",
-  "size": 176159964,
-  "sha256": "647c7067dc964818b5dd5cab9947f51794d6a4de19596b6b6a13b8972fc05b0f",
-  "api_url": "https://api.github.com/repos/zhangchaoyang2026/chirou-updates/releases/assets/963920690",
-  "asset_id": 963920690,
-  "notes": "吃肉搭档 v1.7.7：新增客户端自动升级（打开盯盘页自动检查新版、顶部进度条、下载校验、静默安装并重启，个人数据不丢）；含第154条本地未打包项补齐、第155条量能对比差值亿、第156条板块资金口径与流出榜修正、第157条申万一级板块资金与个股同向展示。"
+  "version": "1.7.8",
+  "published_at": "2026-12-29 17:43:24",
+  "file": "吃肉搭档_升级包_v1.7.8.exe",
+  "asset": "chirou_setup_v1.7.8.exe",
+  "url": "https://github.com/zhangchaoyang2026/chirou-updates/releases/download/v1.7.8/chirou_setup_v1.7.8.exe",
+  "size": 176160240,
+  "sha256": "cf8ff2653cff58a9470ba636822a460082a984baae9e5986907236fdbdbafe27",
+  "api_url": "https://api.github.com/repos/zhangchaoyang2026/chirou-updates/releases/assets/964182948",
+  "asset_id": 964182948,
+  "notes": "1.7.8：两融页在冰蓝极光/玫粉金皮肤下补齐玻璃渐变卡片、细金边与卡头竖条，和其他板块统一；数据与布局不变。"
 }
