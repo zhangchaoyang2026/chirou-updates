@@ -1,0 +1,10 @@
+{
+  "version": "1.7.7",
+  "published_at": "2026-12-29 16:38:32",
+  "file": "吃肉搭档_升级包_v1.7.7.exe",
+  "asset": "chirou_setup_v1.7.7.exe",
+  "url": "https://github.com/zhangchaoyang2026/chirou-updates/releases/download/v1.7.7/chirou_setup_v1.7.7.exe",
+  "size": 176152951,
+  "sha256": "0ba8bbd3b650e8b9a3fd0a534be2e76dc16d74170481104ba84a104e0bcc8db7",
+  "notes": "吃肉搭档 v1.7.7：新增客户端自动升级（打开盯盘页自动检查新版、顶部进度条、下载校验、静默安装并重启，个人数据不丢）；含第154条本地未打包项补齐、第155条量能对比差值亿、第156条板块资金口径与流出榜修正、第157条申万一级板块资金与个股同向展示。"
+}
