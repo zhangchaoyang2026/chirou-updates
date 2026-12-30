@@ -1,12 +1,12 @@
 {
-  "version": "1.7.8",
-  "published_at": "2026-12-29 17:43:24",
-  "file": "吃肉搭档_升级包_v1.7.8.exe",
-  "asset": "chirou_setup_v1.7.8.exe",
-  "url": "https://github.com/zhangchaoyang2026/chirou-updates/releases/download/v1.7.8/chirou_setup_v1.7.8.exe",
-  "size": 176160240,
-  "sha256": "cf8ff2653cff58a9470ba636822a460082a984baae9e5986907236fdbdbafe27",
-  "api_url": "https://api.github.com/repos/zhangchaoyang2026/chirou-updates/releases/assets/964182948",
-  "asset_id": 964182948,
-  "notes": "1.7.8：两融页在冰蓝极光/玫粉金皮肤下补齐玻璃渐变卡片、细金边与卡头竖条，和其他板块统一；数据与布局不变。"
+  "version": "1.7.9",
+  "published_at": "2026-12-30 12:34:47",
+  "file": "吃肉搭档_升级包_v1.7.9.exe",
+  "asset": "chirou_setup_v1.7.9.exe",
+  "url": "https://github.com/zhangchaoyang2026/chirou-updates/releases/download/v1.7.9/chirou_setup_v1.7.9.exe",
+  "size": 176187937,
+  "sha256": "4c9b3874f46adc0e8c7fd7e321d105ef24634949801a05fd2e1def239182d0c8",
+  "api_url": "https://api.github.com/repos/zhangchaoyang2026/chirou-updates/releases/assets/969412407",
+  "asset_id": 969412407,
+  "notes": "预判台修复：数据落后于最近收盘日就自动补跑，不用等晚上 19:00；预判页顶部写清数据日期和预测日期；后台更新完成后页面自动刷新。"
 }
